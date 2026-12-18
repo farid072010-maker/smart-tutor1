@@ -4,6 +4,7 @@ const os = require('node:os');
 const path = require('node:path');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
+process.env.REGISTRATION_OPEN = '1';
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'st-'));
 process.env.DB_PATH = path.join(tmp, 't.db');
