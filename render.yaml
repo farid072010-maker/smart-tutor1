@@ -1,0 +1,27 @@
+
+services:
+  - type: web
+    name: smart-tutor-nadia
+    runtime: node
+    plan: starter
+    buildCommand: npm test
+    startCommand: npm start
+    disk:
+      name: smart-tutor-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: DB_PATH
+        value: /var/data/smart-tutor.db
+      - key: ADMIN_USERNAME
+        value: nadia
+      - key: ADMIN_NAME
+        value: المدربة بوطي نادية
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: REGISTRATION_OPEN
+        value: "0"
