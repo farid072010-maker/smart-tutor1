@@ -1,0 +1,16 @@
+{
+  "name": "smart-tutor",
+  "version": "1.0.0",
+  "description": "منصة المعلم الذكي – SMART TUTOR: منصة تعليمية عربية للتعليم الابتدائي (صاحبة المنصة: بوطي نادية)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "test": "node --no-warnings test.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
